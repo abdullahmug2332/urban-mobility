@@ -1,3 +1,5 @@
+import { BsBusFront } from "react-icons/bs";
+
 export function Footer() {
   return (
     <footer className="bg-card border-t border-border">
@@ -5,8 +7,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-lg font-bold text-foreground mb-2">
-              Urban Mobility Hub
+            <h3 className="text-lg font-bold text-foreground mb-2 flex items-center gap-2 ">
+               <span className="text-primary/80 font-bold text-lg"><BsBusFront className='size-8 '/></span>Urban Mobility Hub
             </h3>
             <p className="text-muted-foreground text-sm">
               Sustainable transportation solutions for modern urban living.
@@ -72,7 +74,7 @@ export function Footer() {
         {/* Divider */}
         <div className="border-t border-border pt-8">
           <p className="text-center text-muted-foreground text-sm">
-            © 2024 St Mary&apos;s Urban Mobility Hub. All rights reserved.
+            © 2026 St Mary&apos;s Urban Mobility Hub. All rights reserved.
           </p>
         </div>
       </div>
