@@ -13,6 +13,13 @@ export const getJourney = (from: string, to: string) => {
         duration: "15 mins",
         cost: "£4.00",
       },
+      {
+        id: 2,
+        mode: "Rail",
+        duration: "40 mins",
+        cost: "£3.00",
+      },
+      
     ],
   });
 };

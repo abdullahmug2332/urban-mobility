@@ -5,11 +5,12 @@ import FareEstimator from "@/pages//Fare-estimiator";
 import { Navbar } from "./components/navbar";
 import { Footer } from "./components/footer";
 import { useEffect } from "react";
-import ServiceUpdates from "./pages/ServiceUpdates";
 import JourneyPlanner from "./pages/JourneyPlanner";
 import NearbyStops from "./pages/NearbyStops";
 import Bikes from "./pages/Bikes";
 import PageLoader from "./components/PageLoader";
+import ServiceUpdatesToast from "./pages/ServiceUpdates";
+import { Toaster } from "react-hot-toast";
 
 function App() {
   const { pathname } = useLocation();
@@ -28,13 +29,14 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/travel-modes" element={<TravelModes />} />
           <Route path="/fare-estimator" element={<FareEstimator />} />
-          <Route path="/updates" element={<ServiceUpdates />} />
-          <Route path="/journey" element={<JourneyPlanner />} />
+          <Route path="/journey-planner" element={<JourneyPlanner />} />
           <Route path="/stops" element={<NearbyStops />} />
           <Route path="/bikes" element={<Bikes />} />
         </Routes>
       </PageLoader>
       <Footer />
+      <ServiceUpdatesToast />
+      <Toaster position="top-right" reverseOrder={false} />
     </>
   );
 }
