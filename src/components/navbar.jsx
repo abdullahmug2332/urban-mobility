@@ -12,6 +12,10 @@ export function Navbar() {
     { href: '/', label: 'Home' },
     { href: '/travel-modes', label: 'Travel Modes' },
     { href: '/fare-estimator', label: 'Fare Estimator' },
+    { href: '/updates', label: 'Updates' },
+    { href: '/journey', label: 'Journey' },
+    { href: '/stops', label: 'Stops' },
+    { href: '/bikes', label: 'Bikes' },
   ]
 
   return (

@@ -69,7 +69,7 @@ export default function FareEstimator() {
       <main className="min-h-screen bg-background">
         {/* Hero Section */}
         <section
-          className="relative w-full h-screen sm:h-[700px] bg-cover bg-center sm:bg-fixed"
+          className="relative w-full h-screen sm:h-[700px] bg-cover bg-center bg-fixed"
           style={{ backgroundImage: "url('/hero3.jpg')" }}
         >
           {/* Overlay */}

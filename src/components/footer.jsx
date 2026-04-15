@@ -8,7 +8,10 @@ export function Footer() {
           {/* Brand */}
           <div>
             <h3 className="text-lg font-bold text-foreground mb-2 flex items-center gap-2 ">
-               <span className="text-primary/80 font-bold text-lg"><BsBusFront className='size-8 '/></span>Urban Mobility Hub
+              <span className="text-primary/80 font-bold text-lg">
+                <BsBusFront className="size-8 " />
+              </span>
+              Urban Mobility Hub
             </h3>
             <p className="text-muted-foreground text-sm">
               Sustainable transportation solutions for modern urban living.
@@ -17,20 +20,29 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Navigation</h4>
+            <h4 className="font-semibold text-foreground mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="/" className="text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="/"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
                   Home
                 </a>
               </li>
               <li>
-                <a href="/travel-modes" className="text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="/travel-modes"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
                   Travel Modes
                 </a>
               </li>
               <li>
-                <a href="/fare-estimator" className="text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="/fare-estimator"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
                   Fare Estimator
                 </a>
               </li>
@@ -41,20 +53,17 @@ export function Footer() {
           <div>
             <h4 className="font-semibold text-foreground mb-4">Services</h4>
             <ul className="space-y-2 text-sm">
-              <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                  Bus Services
-                </a>
+              <li className="text-muted-foreground hover:text-primary transition-colors">
+                Bus Services
               </li>
-              <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                  Rail Network
-                </a>
+              <li className="text-muted-foreground hover:text-primary transition-colors">
+                Rail Network
               </li>
-              <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                  Cycling Support
-                </a>
+              <li className="text-muted-foreground hover:text-primary transition-colors">
+                Cycling Support
+              </li>
+              <li className="text-muted-foreground hover:text-primary transition-colors">
+                Walking Network
               </li>
             </ul>
           </div>
@@ -79,5 +88,5 @@ export function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }
